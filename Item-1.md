@@ -37,7 +37,7 @@ Make a wish is a non-profit organization that helps fulfill the wishes of childr
 Teams: Vicente Ortega, Jillianna Martinez, Shadab Hasnain Khan, Rudy Aldana
 
 - Vicente is a co-owner of a tech company. He founded a tech company with his fellow acquaintances from school. He is currently studying at California State University East Bay to get his Bachelor’s in Computer Science. Vicente founded his shared tech company to improve child growth and help people with disabilities with Video game technology. The goal is to improve the life-supporting technology we use every day and combine it with the tech used by video game companies. 
-![](https://github.com/HasnainKhan01/CS230/blob/main/Screen%20Shot%202021-11-09%20at%2012.54.44%20PM.png)
+
 
 - Jillianna is a co-owner of the company Siege Tech. They are currently studying for Bachelor's in Computer Science and a Minor in Japanese from CSU East Bay. As one of the founders of Siege Tech, they believe in improving everyday life using technology from video games. They focus on using technology to help people with disabilities or special needs.
 ![](https://github.com/HasnainKhan01/CS230/blob/main/Screen%20Shot%202021-11-09%20at%2012.54.44%20PM.png)
