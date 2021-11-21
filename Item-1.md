@@ -15,7 +15,9 @@ b. There is a real need for it.
 c. This idea came from witnessing firsthand people who are handicapped. 
 
 What is the purpose, values, and mission? 
+
 a. Does this help with children with disabilities?
+
 b. Is the technology ethical and efficient? 
 
 External opportunities
