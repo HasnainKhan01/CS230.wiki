@@ -3,6 +3,7 @@ Company name: Siege Tech
 What are the goals? 
 
 Video game tech and software to other applications (Helping people with disabilities, and child growth) 
+
 Have a standalone tablet that has our name on it. 
 
 Have an app that was made with the collaboration of Unity Software and Unreal Engine. 
