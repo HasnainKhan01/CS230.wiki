@@ -7,6 +7,7 @@ Video game tech and software to other applications (Helping people with disabili
 Have a standalone tablet that has our name on it. 
 
 Have an app that was made with the collaboration of Unity Software and Unreal Engine. 
+
 Where did your idea come from (a class, a job, a need)?
 
 a. This idea came from the idea of human empathy to help others.
