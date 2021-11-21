@@ -57,6 +57,7 @@ Teams: Vicente Ortega, Jillianna Martinez, Shadab Hasnain Khan, Rudy Aldana
 
 
 Strategy: Objectives- Key Results:
+
 Build our app for people with disabilities in 1 year.
 1. Recruit a team of five developers in 3 months to work on app development.
 2. Have a functional program within 9 months.
