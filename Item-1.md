@@ -84,7 +84,8 @@ Slogan: Kids are the future and we chose to invest in them
 
 
 
-
+Reference Page:
+Aljafari, Abdulla. “Apple Inc.. Industry Analysis - Business Policy and Strategy.” Online International Journal, Peer Reviewed Scholarly Journals, 2016. https://www.ijser.org/paper/Apple-Inc-Industry-Analysis-Business-Policy-and-Strategy.html
 
 
 
