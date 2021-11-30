@@ -12,9 +12,9 @@ Where did your idea come from (a class, a job, a need)?
 
 a. This idea came from the idea of human empathy to help others.
 
-b. There is a real need for it. 
+b. There is always a need for helping people. 
 
-c. This idea came from witnessing firsthand people who are handicapped. 
+c. This idea came from witnessing firsthand people who are handicapped since they are very vulnerable. 
 
 What is the purpose, values, and mission? 
 
